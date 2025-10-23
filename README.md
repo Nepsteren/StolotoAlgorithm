@@ -116,11 +116,3 @@ docker-compose up --build -d
 После этого:
 - Бэкенд: `http://<IP>:8080`
 - Фронтенд: `http://<IP>:3000`
-
-## 👨‍💻 Авторы
-
-**Команда FrendZona**  
-Проект создан в рамках хакатона **Product Programming 2025**.  
-- Backend — .NET / C#  
-- Frontend — React / Vite  
-- Infrastructure — Docker / VPS / PostgreSQL  
